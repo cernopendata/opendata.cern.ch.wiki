@@ -1,0 +1,14 @@
+==================
+ opendata.cern.ch
+==================
+
+Triage
+------
+
+Issues with missing milestones:  *(should be zero)*
+
+- https://github.com/cernopendata/opendata.cern.ch/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
+
+Issues without assignees: *(should be close to zero)*
+
+- https://github.com/cernopendata/opendata.cern.ch/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee
