@@ -1,0 +1,24 @@
+CERN Open Data Roadmap
+======================
+
+Porting CERN Open Data to Invenio 3.0:
+
+.. image:: http://simko.home.cern.ch/simko/tmp/cap-recap-and-roadmap-2016-07-05/cod3.png
+
+Tracking progress via GitHub searches:
+
+- https://github.com/issues?q=user%3Acernopendata+milestone%3ACOD3-Data-Model
+- https://github.com/issues?q=user%3Acernopendata+milestone%3ACOD3-UI
+- https://github.com/issues?q=user%3Acernopendata+milestone%3ACOD3-Overlay
+- https://github.com/issues?q=user%3Acernopendata+milestone%3ACOD3-Data-Migration
+- https://github.com/issues?q=user%3Acernopendata+milestone%3AMC-Raw-Reference-Data-Release
+- https://github.com/issues?q=user%3Acernopendata+milestone%3ACMS-Run2012-Release
+
+Tracking progress via Kanban boards:
+
+- https://waffle.io/cernopendata/opendata.cern.ch?milestone=COD3-Data-Model
+- https://waffle.io/cernopendata/opendata.cern.ch?milestone=COD3-UI
+- https://waffle.io/cernopendata/opendata.cern.ch?milestone=COD3-Overlay
+- https://waffle.io/cernopendata/opendata.cern.ch?milestone=COD3-Data-Migration
+- https://waffle.io/cernopendata/opendata.cern.ch?milestone=MC-Raw-Reference-Data-Release
+- https://waffle.io/cernopendata/opendata.cern.ch?milestone=CMS-Run2012-Release
