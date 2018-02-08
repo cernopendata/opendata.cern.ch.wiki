@@ -20,4 +20,34 @@ More documentation:
 - Any issues and limitations (if applicable)
 - Licensing/Waiver: We commonly use the Creative Commons Public Domain dedication, https://creativecommons.org/publicdomain/zero/1.0/
 
+### Protocol details:
+0. We need to upload files to EOSPUBLIC's upload area. We will need to grant the submitter the permission to do that.
 
+1. Please transfer your datasets, notebooks, and any other material for
+  the new LHCb records there:
+
+     /eos/opendata/lhcb/upload/
+
+2. We should also muse about finding an appropriate final directory
+  structure for these files. 
+
+  We could use for example:
+
+     /eos/opendata/lhcb/AnalysisExercise/MatterAntimatter2017/datasets/...
+     /eos/opendata/lhcb/AnalysisExercise/MatterAntimatter2017/notebooks/...
+     /eos/opendata/lhcb/AnalysisExercise/MatterAntimatter2017/documentation/...
+
+  Ideally, the chosen directory structure should be flexible enough so
+  that it could accommodate other possible future examples, or future
+  versions of this very example with more data, etc.
+
+  Note that you can also see what we've been doing with other
+  experiments for inspiration, for example latest ATLAS outreach
+  release:
+
+     $ export EOS_MGM_URL=root://eospublic.cern.ch
+     $ eos ls -1 /eos/opendata/atlas/OutreachDatasets/2016-07-29/
+     Data
+     MC
+     SW
+     VM
