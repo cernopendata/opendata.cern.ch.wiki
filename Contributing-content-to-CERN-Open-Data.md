@@ -1,5 +1,8 @@
 There are a few things we need to prepare datasets for their publication on COD:
 
+### Summary
+There are a few things to consider, e.g. metadata, documentation, file transfer/protocol. Details are given below and can of course be discussed with the CERN Open Data team.
+
 
 ### Metadata
 
@@ -20,7 +23,7 @@ More documentation:
 - Any issues and limitations (if applicable)
 - Licensing/Waiver: We commonly use the Creative Commons Public Domain dedication, https://creativecommons.org/publicdomain/zero/1.0/
 
-### Protocol details:
+### Protocol details
 0. We need to upload files to EOSPUBLIC's upload area. We will need to grant the submitter the permission to do that.
 
 1. Please transfer your datasets, notebooks, and any other material for
