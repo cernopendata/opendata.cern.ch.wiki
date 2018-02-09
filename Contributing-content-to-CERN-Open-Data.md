@@ -6,7 +6,7 @@ There are a few things to consider, e.g. metadata, documentation, file transfer/
 
 ### Metadata
 
-Practically, this means that for each record we  need some basic metadata. This is also needed to register a DOI for the dataset/materials:
+Practically, this means that for each record we need some basic metadata. This is also needed to register a DOI for the dataset/materials:
 
 Basic metadata:
 - Record title
@@ -27,14 +27,13 @@ More documentation:
 0. We need to upload files to EOSPUBLIC's upload area. We will need to grant the submitter the permission to do that.
 
 1. Please transfer your datasets, notebooks, and any other material for
-  the new LHCb records there:
+  news records there.
 
-     /eos/opendata/lhcb/upload/
 
-2. We should also muse about finding an appropriate final directory
+2. Then we also need to muse about finding an appropriate final directory
   structure for these files. 
 
-  We could use for example:
+  We could use (LHCb as an example):
 
      /eos/opendata/lhcb/AnalysisExercise/MatterAntimatter2017/datasets/...
      /eos/opendata/lhcb/AnalysisExercise/MatterAntimatter2017/notebooks/...
