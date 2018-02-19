@@ -1,7 +1,7 @@
 There are a few things we need to prepare datasets for their publication on COD:
 
 ### Summary
-There are a few things to consider, e.g. metadata, documentation, file transfer/protocol. Details are given below and can of course be discussed with the CERN Open Data team. For each release, we also need to decide the kind of collection or visualization that is needed or might be helpful. Most important is to keep in mind that the releases are public and hence the audience is widespread - from laymen, citizen scientists, students to experts. 
+We consider the following aspects, e.g. metadata, documentation, file transfer/protocol. Details are given below and can of course be discussed with the CERN Open Data team. For each release, we also need to decide the kind of collection or visualization that is needed or might be helpful. Most important is to keep in mind that the releases are public and hence the audience is widespread - from laymen, citizen scientists, students to experts. 
 
 ### Metadata
 
