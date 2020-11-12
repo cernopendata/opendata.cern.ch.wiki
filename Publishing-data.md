@@ -140,7 +140,7 @@ our [development site](http://opendata-dev.cern.ch) so that you can
 see how the pages look like, verify data download, run any software
 examples, etc.
 
-## step 8: Mint DOI and publish on production site
+## Step 8: Mint DOI and publish on production site
 
 Finally, when everything is ready, we shall mint and register DOIs,
 publish the data on the production system, and if applicable announce
