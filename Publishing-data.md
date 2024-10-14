@@ -79,7 +79,7 @@ CERN Open Data team.
 When the data files are transferred to their final destination, we
 start preparing the bibliographic records describing the data. The
 records are basically JSON files [living in our source code
-repository](https://github.com/cernopendata/opendata.cern.ch/tree/master/cernopendata/modules/fixtures/data/records).
+repository](https://github.com/cernopendata/opendata.cern.ch/tree/master/data/records).
 The JSON files follow a certain JSON Schema and contain all the
 information about metadata. The metadata can be of the usual general
 kind (author, title, data-taking year, etc) but also describing some
